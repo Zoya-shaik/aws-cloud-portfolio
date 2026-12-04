@@ -10,7 +10,7 @@ I am an aspiring Cloud and DevOps professional currently pursuing a six-month AW
 
 This portfolio documents my learning journey, technical skills, projects, and achievements.
 
----
+----
 
 ## 👩‍💻 About Me
 
